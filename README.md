@@ -6,6 +6,14 @@
 
 ## Featured Projects
 
+### [**thoughtpunch/claudetube**](https://github.com/thoughtpunch/claudetube)
+
+Ask your AI assistant what the presenter changed on screen. ClaudeTube gives it a timestamped transcript and the video frame to inspect. It works with online videos and local recordings, using the model in your MCP client or a provider you configure.
+
+[Quick start](https://github.com/thoughtpunch/claudetube#quick-start) · [Provider setup](https://github.com/thoughtpunch/claudetube/blob/main/documentation/guides/providers.md)
+
+---
+
 ### [**thoughtpunch/postscanmail**](https://github.com/thoughtpunch/postscanmail)
 
 <p align="center">
@@ -22,6 +30,7 @@ Unofficial local-first virtual mailbox archiver, CLI (`psm`), and **Model Contex
 
 ---
 
+### [**thoughtpunch/solar-monitor**](https://github.com/thoughtpunch/solar-monitor)
 
 <p align="center">
   <a href="https://github.com/thoughtpunch/solar-monitor">
@@ -43,5 +52,6 @@ Universal, AI-ready home solar & battery monitoring platform and **Model Context
 |---------|-------------|
 | [**postscanmail**](https://github.com/thoughtpunch/postscanmail) | Unofficial CLI, local OCR archive, 5-destination storage, Draft 2020-12 JSON Schemas, SQLite FTS5 search & MCP server for PostScan Mail |
 | [**solar-monitor**](https://github.com/thoughtpunch/solar-monitor) | Universal home solar & battery monitoring platform + MCP server (Sol-Ark, Enphase, SolarEdge, Tesla Powerwall, Fronius) |
+| [**claudetube**](https://github.com/thoughtpunch/claudetube) | Timestamped transcripts and frames for your AI assistant |
 | [**murmurs**](https://github.com/thoughtpunch/murmurs) | Read, search, and export Apple Voice Memos & on-device transcripts — Python CLI, Agent Skill & MCP server |
 | [**universal_contacts**](https://github.com/thoughtpunch/universal_contacts) | Cross-source contact de-duplication, merge, local SQLite CLI & MCP server |
