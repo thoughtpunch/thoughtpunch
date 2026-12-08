@@ -6,6 +6,22 @@
 
 ## Featured Projects
 
+### [**thoughtpunch/murmurs**](https://github.com/thoughtpunch/murmurs)
+
+<p align="center">
+  <a href="https://github.com/thoughtpunch/murmurs">
+    <img src="https://raw.githubusercontent.com/thoughtpunch/murmurs/main/assets/header.png" alt="murmurs — Read, search, and export Apple Voice Memos and their on-device transcripts" width="100%" />
+  </a>
+</p>
+
+Unofficial, read-only macOS Python library, CLI (`murmurs`), Agent Skill, slash commands, and **Model Context Protocol (MCP)** server connecting **Claude Code**, **OpenAI Codex**, and **Antigravity (AGY)** to your Apple Voice Memos and their built-in on-device transcripts *(independent community project; not affiliated with Apple Inc.)*.
+
+- **Zero-Dependency Core + Pure Box-Seeking:** Python 3.10+ stdlib only; opens `CloudRecordings.db` via read-only SQLite Online Backup snapshots (excluding Recently Deleted by default), extracts `.m4a` (`tsrp`) and `.qta` (QuickTime `meta → keys/ilst/data`) transcripts without loading audio streams
+- **SQLite FTS5 Search + Multi-Format Export:** Single-snapshot `0600`/`0700` local SQLite FTS5 cache for sub-millisecond search, plus incremental export & `show` in JSON, Markdown (YAML frontmatter), WebVTT (`.vtt`), and SubRip (`.srt`)
+- **Full Read-Only MCP + Cross-Client Workflows:** 5 read-only annotated tools, `murmurs://status` resource, 4 native MCP prompts, 4 slash commands (`/voice-memos`, `/memo-summary`, `/memo-search`, `/memo-actions`), `murmurs doctor`, and 100% statement & branch test coverage
+
+---
+
 ### [**thoughtpunch/claudetube**](https://github.com/thoughtpunch/claudetube)
 
 Ask your AI assistant what the presenter changed on screen. ClaudeTube gives it a timestamped transcript and the video frame to inspect. It works with online videos and local recordings, using the model in your MCP client or a provider you configure.
@@ -53,5 +69,5 @@ Universal, AI-ready home solar & battery monitoring platform and **Model Context
 | [**postscanmail**](https://github.com/thoughtpunch/postscanmail) | Unofficial CLI, local OCR archive, 5-destination storage, Draft 2020-12 JSON Schemas, SQLite FTS5 search & MCP server for PostScan Mail |
 | [**solar-monitor**](https://github.com/thoughtpunch/solar-monitor) | Universal home solar & battery monitoring platform + MCP server (Sol-Ark, Enphase, SolarEdge, Tesla Powerwall, Fronius) |
 | [**claudetube**](https://github.com/thoughtpunch/claudetube) | Timestamped transcripts and frames for your AI assistant |
-| [**murmurs**](https://github.com/thoughtpunch/murmurs) | Read, search, and export Apple Voice Memos & on-device transcripts — Python CLI, Agent Skill & MCP server |
+| [**murmurs**](https://github.com/thoughtpunch/murmurs) | Unofficial read-only macOS library, CLI, SQLite FTS5 search, JSON/MD/VTT/SRT export, Agent Skill & MCP server for Apple Voice Memos |
 | [**universal_contacts**](https://github.com/thoughtpunch/universal_contacts) | Cross-source contact de-duplication, merge, local SQLite CLI & MCP server |
