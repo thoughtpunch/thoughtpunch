@@ -4,15 +4,31 @@
 
 ---
 
-## Featured Project: Solar Monitor
+## Featured Projects
+
+### [**thoughtpunch/postscanmail**](https://github.com/thoughtpunch/postscanmail)
+
+<p align="center">
+  <a href="https://github.com/thoughtpunch/postscanmail">
+    <img src="https://raw.githubusercontent.com/thoughtpunch/postscanmail/main/assets/header.png" alt="postscanmail — Physical mail to local OCR archive, CLI, and MCP server" width="100%" />
+  </a>
+</p>
+
+Unofficial local-first virtual mailbox archiver, CLI (`psm`), and **Model Context Protocol (MCP)** server connecting **Claude Code**, **OpenAI Codex**, and **Antigravity (AGY)** to your PostScan Mail archive *(independent community project; not affiliated with PostScan Mail)*.
+
+- **Local OCR + RAG Search:** 3-tier text extraction (`pdftotext` → Apple Vision → Tesseract), SQLite + FTS5 whole-item & page-level passage retrieval, plus multimodal scan/envelope page inspection
+- **5 Configurable Storage Engines & JSON Schemas:** Store archives via `MAIL_STORAGE_PATH` across `local`/`file://`, `mnt://` (mount-verified NAS/SMB/NFS), `ftp`/`ftps://`, `webdav`/`webdavs://`, and `s3://`, with machine-verified Draft 2020-12 JSON Schemas for physical mail & addresses
+- **Full MCP Server + Cross-Client Workflows:** 25 tools, 7 resources, 4 native prompts, slash commands (`.claude/commands/` & `.agents/skills/`), server-side destructive confirmation guards, and 100% offline test coverage
+
+---
+
+### [**thoughtpunch/solar-monitor**](https://github.com/thoughtpunch/solar-monitor)
 
 <p align="center">
   <a href="https://github.com/thoughtpunch/solar-monitor">
     <img src="https://raw.githubusercontent.com/thoughtpunch/solar-monitor/main/docs/assets/header.png" alt="Solar Monitor — Universal Home Solar & Battery Intelligence for AI & MCP" width="100%" />
   </a>
 </p>
-
-### [**thoughtpunch/solar-monitor**](https://github.com/thoughtpunch/solar-monitor)
 
 Universal, AI-ready home solar & battery monitoring platform and **Model Context Protocol (MCP)** server connecting **Claude Code**, **OpenAI Codex**, and **Antigravity (AGY)** directly to home solar ecosystems.
 
@@ -26,8 +42,8 @@ Universal, AI-ready home solar & battery monitoring platform and **Model Context
 
 | Project | Description |
 |---------|-------------|
+| [**postscanmail**](https://github.com/thoughtpunch/postscanmail) | Unofficial CLI, local OCR archive, 5-destination storage, Draft 2020-12 JSON Schemas, SQLite FTS5 search & MCP server for PostScan Mail |
 | [**solar-monitor**](https://github.com/thoughtpunch/solar-monitor) | Universal home solar & battery monitoring platform + MCP server (Sol-Ark, Enphase, SolarEdge, Tesla Powerwall, Fronius) |
 | [**claudetube**](https://github.com/thoughtpunch/claudetube) | Let Claude Code watch YouTube videos |
 | [**murmurs**](https://github.com/thoughtpunch/murmurs) | Read, search, and export Apple Voice Memos & on-device transcripts — Python CLI, Agent Skill & MCP server |
-| [**postscanmail**](https://github.com/thoughtpunch/postscanmail) | CLI, local OCR archive, SQLite FTS5 search, and MCP server for PostScan Mail |
 | [**universal_contacts**](https://github.com/thoughtpunch/universal_contacts) | Cross-source contact de-duplication, merge, local SQLite CLI & MCP server |
