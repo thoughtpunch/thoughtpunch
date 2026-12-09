@@ -17,7 +17,8 @@
 Universal, AI-native home solar & battery monitoring platform and **Model Context Protocol (MCP)** server connecting **Claude Code**, **OpenAI Codex**, and **Antigravity (AGY)** directly to cloud and local home solar ecosystems.
 
 - **9 Built-In Adapters (Cloud + Direct Local Protocols):** Sol-Ark (MySolArk Cloud w/ auto-SN, BMS temp, MPPT strings & split-phase AC), Enphase, SolarEdge, Tesla Powerwall, Fronius, **SunSpec / Modbus TCP** (with Sol-Ark F1–F64 fault decoding), **Home Assistant**, **MQTT / SolarAssistant**, and a zero-config Demo simulator
-- **Full MCP Server:** 20 annotated tools, 6 resources, 6 prompts, 9 slash commands, stdio & Streamable HTTP transports, and two-layer dry-run-first inverter control safety (`SOLAR_ALLOW_CONTROL=1`)
+- **Install Anywhere (`v0.4.0`):** [PyPI](https://pypi.org/project/solar-monitor/) (`pip install solar-monitor` / `uvx solar-monitor mcp`), Homebrew (`brew install thoughtpunch/tap/solar-monitor`), and multi-arch Docker (`ghcr.io/thoughtpunch/solar-monitor:latest`, `amd64` + `arm64` w/ SLSA provenance)
+- **Full MCP Server:** 20 annotated tools, 6 resources, 6 prompts, 9 slash commands, stdio & Streamable HTTP transports (Claude Code, OpenAI Codex, Antigravity, Hermes Agent, Home Assistant native MCP Client), and two-layer dry-run-first inverter control safety (`SOLAR_ALLOW_CONTROL=1`)
 - **Solar Intelligence & Ops:** Zero-key Open-Meteo irradiance forecasting, `evcc`-inspired EV/appliance surplus advisor, 24h TOU tariff optimizer, 0–100 automated system diagnostics, overnight battery depletion forecasting, outage postmortems, multi-channel alerts, and an animated SVG live power-flow dashboard
 
 ---
