@@ -6,6 +6,22 @@
 
 ## Featured Projects
 
+### [**thoughtpunch/solar-monitor**](https://github.com/thoughtpunch/solar-monitor)
+
+<p align="center">
+  <a href="https://github.com/thoughtpunch/solar-monitor">
+    <img src="https://raw.githubusercontent.com/thoughtpunch/solar-monitor/main/docs/assets/header.png" alt="Solar Monitor — Universal Home Solar & Battery Intelligence for AI & MCP" width="100%" />
+  </a>
+</p>
+
+Universal, AI-native home solar & battery monitoring platform and **Model Context Protocol (MCP)** server connecting **Claude Code**, **OpenAI Codex**, and **Antigravity (AGY)** directly to cloud and local home solar ecosystems.
+
+- **9 Built-In Adapters (Cloud + Direct Local Protocols):** Sol-Ark (MySolArk Cloud w/ auto-SN, BMS temp, MPPT strings & split-phase AC), Enphase, SolarEdge, Tesla Powerwall, Fronius, **SunSpec / Modbus TCP** (with Sol-Ark F1–F64 fault decoding), **Home Assistant**, **MQTT / SolarAssistant**, and a zero-config Demo simulator
+- **Full MCP Server:** 20 annotated tools, 6 resources, 6 prompts, 9 slash commands, stdio & Streamable HTTP transports, and two-layer dry-run-first inverter control safety (`SOLAR_ALLOW_CONTROL=1`)
+- **Solar Intelligence & Ops:** Zero-key Open-Meteo irradiance forecasting, `evcc`-inspired EV/appliance surplus advisor, 24h TOU tariff optimizer, 0–100 automated system diagnostics, overnight battery depletion forecasting, outage postmortems, multi-channel alerts, and an animated SVG live power-flow dashboard
+
+---
+
 ### [**thoughtpunch/murmurs**](https://github.com/thoughtpunch/murmurs)
 
 <p align="center">
@@ -46,28 +62,12 @@ Unofficial local-first virtual mailbox archiver, CLI (`psm`), and **Model Contex
 
 ---
 
-### [**thoughtpunch/solar-monitor**](https://github.com/thoughtpunch/solar-monitor)
-
-<p align="center">
-  <a href="https://github.com/thoughtpunch/solar-monitor">
-    <img src="https://raw.githubusercontent.com/thoughtpunch/solar-monitor/main/docs/assets/header.png" alt="Solar Monitor — Universal Home Solar & Battery Intelligence for AI & MCP" width="100%" />
-  </a>
-</p>
-
-Universal, AI-ready home solar & battery monitoring platform and **Model Context Protocol (MCP)** server connecting **Claude Code**, **OpenAI Codex**, and **Antigravity (AGY)** directly to home solar ecosystems.
-
-- **Top 5 Solar Ecosystems + Simulator:** Sol-Ark, Enphase, SolarEdge, Tesla Powerwall, Fronius, and a zero-config Demo simulator
-- **Full MCP Server:** 16 tools, 5 resources, 4 prompts, stdio & Streamable HTTP transports, dry-run-first safety + host opt-in control gate
-- **Intelligence & Ops:** Weather-aware hourly-profile overnight battery depletion forecasting, what-if capacity simulations, historical outage postmortems, multi-channel alerts, and a local Vue 3 dashboard
-
----
-
 ## More Open-Source AI & MCP Projects
 
 | Project | Description |
 |---------|-------------|
+| [**solar-monitor**](https://github.com/thoughtpunch/solar-monitor) | Universal home solar & battery monitoring platform + MCP server (9 cloud & local Modbus/HA/MQTT adapters, 20 MCP tools, EV surplus, TOU & diagnostics) |
 | [**postscanmail**](https://github.com/thoughtpunch/postscanmail) | Unofficial CLI, local OCR archive, 5-destination storage, Draft 2020-12 JSON Schemas, SQLite FTS5 search & MCP server for PostScan Mail |
-| [**solar-monitor**](https://github.com/thoughtpunch/solar-monitor) | Universal home solar & battery monitoring platform + MCP server (Sol-Ark, Enphase, SolarEdge, Tesla Powerwall, Fronius) |
 | [**claudetube**](https://github.com/thoughtpunch/claudetube) | Timestamped transcripts and frames for your AI assistant |
 | [**murmurs**](https://github.com/thoughtpunch/murmurs) | Unofficial read-only macOS library, CLI, SQLite FTS5 search, JSON/MD/VTT/SRT export, Agent Skill & MCP server for Apple Voice Memos |
 | [**universal_contacts**](https://github.com/thoughtpunch/universal_contacts) | Cross-source contact de-duplication, merge, local SQLite CLI & MCP server |
